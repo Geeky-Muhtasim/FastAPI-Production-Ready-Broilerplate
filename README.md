@@ -2,7 +2,7 @@
 
 A production-ready FastAPI boilerplate implementing **SOLID principles** and **Clean Architecture** patterns. Perfect for building scalable, maintainable backend applications including ERP systems, SaaS platforms, and enterprise solutions.
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 This boilerplate follows **Ports & Adapters (Hexagonal Architecture)** with clear separation of concerns:
 
@@ -11,20 +11,20 @@ This boilerplate follows **Ports & Adapters (Hexagonal Architecture)** with clea
 - **Presentation Layer**: Thin API layer (FastAPI routers)
 - **Core Layer**: Shared utilities and cross-cutting concerns
 
-## ✨ Key Features
+## Key Features
 
-- ✅ **SOLID Principles**: SRP, OCP, LSP, ISP, DIP implementation
-- ✅ **Clean Architecture**: Domain-driven design with ports & adapters
-- ✅ **Unit of Work**: Transaction management with automatic rollback
-- ✅ **Dual Database Support**: Sync (default) and Async (opt-in) adapters
-- ✅ **Comprehensive Testing**: Unit, integration, and API tests
-- ✅ **Security**: JWT authentication, password hashing, CORS
-- ✅ **Monitoring**: Request ID tracking, structured logging, rate limiting
-- ✅ **Docker Support**: Containerization with Docker Compose
-- ✅ **CI/CD**: GitHub Actions for automated testing and deployment
-- ✅ **Development Tools**: Pre-commit hooks, linting, formatting
+- **SOLID Principles**: SRP, OCP, LSP, ISP, DIP implementation
+- **Clean Architecture**: Domain-driven design with ports & adapters
+- **Unit of Work**: Transaction management with automatic rollback
+- **Dual Database Support**: Sync (default) and Async (opt-in) adapters
+- **Comprehensive Testing**: Unit, integration, and API tests
+- **Security**: JWT authentication, password hashing, CORS
+- **Monitoring**: Request ID tracking, structured logging, rate limiting
+- **Docker Support**: Containerization with Docker Compose
+- **CI/CD**: GitHub Actions for automated testing and deployment
+- **Development Tools**: Pre-commit hooks, linting, formatting
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -72,7 +72,7 @@ This boilerplate follows **Ports & Adapters (Hexagonal Architecture)** with clea
    - ReDoc: http://localhost:8000/redoc
    - Health Check: http://localhost:8000/health
 
-## 🧪 Testing
+## Testing
 
 Run the complete test suite:
 
@@ -90,7 +90,7 @@ pytest tests/test_users.py
 pytest -v
 ```
 
-## 🐳 Docker Support
+## Docker Support
 
 ### Development with Docker
 
@@ -188,7 +188,7 @@ tests/                    # Test suite
 └── requirements.txt   # Python dependencies
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -226,7 +226,7 @@ The boilerplate supports both sync and async database operations:
 - **Sync (Default)**: Uses `psycopg` with SQLAlchemy ORM
 - **Async (Optional)**: Set `DB_ASYNC=true` to enable async adapters
 
-## 🏢 Extending for ERP Applications
+## Extending for ERP Applications
 
 This boilerplate is perfect for ERP systems. Here's how to add new modules:
 
@@ -295,7 +295,7 @@ def create_customer(payload: CustomerCreate, session = Depends(get_session)):
     return uc.execute(CreateCustomerInput(**payload.model_dump()))
 ```
 
-## 🔒 Security Features
+## Security Features
 
 - **JWT Authentication**: Secure token-based authentication
 - **Password Hashing**: Bcrypt password hashing
@@ -303,14 +303,14 @@ def create_customer(payload: CustomerCreate, session = Depends(get_session)):
 - **Rate Limiting**: Request rate limiting
 - **Request ID Tracking**: Request tracing for security audits
 
-## 📊 Monitoring & Observability
+## Monitoring & Observability
 
 - **Structured Logging**: JSON-formatted logs with request IDs
 - **Health Checks**: Application health monitoring
 - **Request Tracing**: End-to-end request tracking
 - **Error Handling**: Centralized error handling and reporting
 
-## 🚀 Deployment
+## Deployment
 
 ### Production Checklist
 
@@ -337,27 +337,10 @@ docker run -d \
   your-app:latest
 ```
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- FastAPI team for the excellent framework
-- SQLAlchemy team for the ORM
-- All contributors who helped improve this boilerplate
-
-## 📞 Support
-
-- 📧 Email: support@yourcompany.com
-- 💬 Discord: [Join our community](https://discord.gg/your-server)
-- 📖 Documentation: [Full documentation](https://docs.yourcompany.com)
-- 🐛 Issues: [GitHub Issues](https://github.com/your-username/fastapi-solid-boilerplate/issues)
